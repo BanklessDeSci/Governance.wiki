@@ -3,6 +3,10 @@
 
 ***NOTE: In order to request membership you must initliaize a gov.identity repository in your public GitHub. To do this download the desktop applicati0n and follow the Wiki.**
 
+See the Using Gov4Git wiki page to complete creation of you gov.identity
+https://github.com/BanklessDeSci/Governance/wiki/Using-Gov4Git
+
+
 
 Create an issue here: https://github.com/BanklessDeSci/Governance/issues/new?assignees=ORGANIZER_GITHUB_USER&labels=gov4git%3Ajoin&projects=&template=join.yml&title=I%27d+like+to+join+this+project%27s+community
 
